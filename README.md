@@ -1,29 +1,33 @@
-# Scripta 💊
+# Scripta
 
-A modern, tactile medication management application built with **SwiftUI** and **WidgetKit**. Designed according to Apple Human Interface Guidelines with tactile physics and continuous squircles, Scripta ensures you never miss a dose, lose track of refills, or fall behind on your treatment schedule.
+A medication scheduling and adherence tracking app built with SwiftUI and WidgetKit, implementing Apple HIG tactile design principles.
 
-## ✨ Key Features
+## Overview
 
-* **Tactile Design System:** Custom iOS 18+ interface featuring continuous squircle geometry, spring physics, and haptic feedback.
-* **Interactive Capability Tour:** Guided onboarding introducing medication scheduling, intake reminders, and low-stock alerts.
-* **Today Schedule & Quick Actions:** Chronological dose timeline with one-tap completion and interactive progress rings.
-* **Smart Stock & Refill Alerts:** Automatic pill inventory tracking with proactive low-stock warnings.
-* **Adherence Analytics:** Visual calendar and streak tracking to monitor medication compliance over time.
-* **WidgetKit Integration:** Small (dose countdown), Medium (daily schedule timeline), and Large (weekly adherence + refill alerts) Home Screen widgets.
+Scripta provides schedule management, dose tracking, and low-inventory alerts. The interface is built around custom design tokens featuring continuous squircles, spring physics, and haptic feedback. Home Screen widgets provide immediate visibility into upcoming doses and weekly compliance.
 
-## 📸 Preview
+## Core Features
+
+- Intake timeline: Chronological daily schedule with one-tap confirmation and adherence progress rings.
+- Inventory management: Automated pill count decrements per taken dose with configurable low-stock threshold warnings.
+- Adherence history: Monthly calendar view with streak tracking and compliance rates.
+- WidgetKit extension: Small (next dose countdown), Medium (daily timeline), and Large (weekly adherence and stock warnings) widgets sharing data through App Groups.
+- Interactive onboarding: Multi-step capability tour for configuring schedules and notification permissions.
+
+## Interface Preview
 
 | Today Schedule | Treatment Vault | Progress & Adherence | Capability Tour |
 | :---: | :---: | :---: | :---: |
 | <img src="screenshots/today.png" width="200"> | <img src="screenshots/treatments.png" width="200"> | <img src="screenshots/progress.png" width="200"> | <img src="screenshots/widgets.png" width="200"> |
 
-## 🛠 Technical Details
-* **Frontend:** 100% SwiftUI (iOS 18+ tactile design tokens)
-* **Extensions:** WidgetKit Extension (Small, Medium, Large)
-* **Architecture:** MVVM, App Groups container for widget data sharing
-* **Interactions:** Custom spring animations, UIImpactFeedbackGenerator, SF Symbols 5 hierarchical rendering
+## Technical Specifications
+
+- Platform: iOS 18+
+- Frameworks: SwiftUI, WidgetKit, UserNotifications
+- Architecture: MVVM with shared storage provider
+- Data sharing: App Group container (`group.comMesh.Scripta`) synchronization between main app and widget extension
+- UI components: Custom continuous squircle modifiers, tactile spring button styles, and SF Symbols 5 hierarchical rendering
 
 ---
 
-> [!NOTE]
-> **Portfolio Showcase:** The source code for Scripta is hosted in a private repository. This public mirror serves to demonstrate the app's architectural design, UI/UX implementation, and feature set.
+The source code for Scripta is private. This repository serves as a portfolio showcase of the application's interface design and technical architecture.
