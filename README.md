@@ -13,7 +13,7 @@ A modern, tactile medication management application built with **SwiftUI** and *
 
 ## 📸 Preview
 
-| Today Schedule | Treatment Vault | Progress & Adherence | WidgetKit |
+| Today Schedule | Treatment Vault | Progress & Adherence | Capability Tour |
 | :---: | :---: | :---: | :---: |
 | <img src="screenshots/today.png" width="200"> | <img src="screenshots/treatments.png" width="200"> | <img src="screenshots/progress.png" width="200"> | <img src="screenshots/widgets.png" width="200"> |
 
