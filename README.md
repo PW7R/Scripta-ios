@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="screenshots/banner.png" alt="Scripta — Calm medication schedules, refill runway tracking, and glanceable widgets" width="100%" />
+  <img src="screenshots/banner.png" alt="Scripta: calm medication schedules, refill runway tracking, and glanceable widgets" width="100%" />
 </p>
 
 # Scripta
@@ -8,7 +8,7 @@ A calm, local-first medication reminder and adherence tracking app built with Sw
 
 ## Overview
 
-Scripta organizes daily medications along a clear chronological timeline with meal context, remaining supply counts, and one-tap confirmation — no accounts, no sign-up walls, and no noisy alarms. An App Group store powers Home Screen widgets and on-device PDF reports so schedules stay glanceable and easy to share at appointments.
+Scripta organizes daily medications along a clear chronological timeline with meal context, remaining supply counts, and one-tap confirmation. No accounts, no sign-up walls, and no noisy alarms. An App Group store powers Home Screen widgets and on-device PDF reports so schedules stay glanceable and easy to share at appointments.
 
 ## Highlights
 
